@@ -102,7 +102,7 @@ async function connectWisp(wisp) {
     "https://cdn.jsdelivr.net/npm/@mercuryworkshop/epoxy-transport@2.1.28/dist/index.mjs",
     [{ wisp }],
   );
-  scramjet.client = connection;
+scramjet.client = new BareMux.BareClient();
   return connection;
 }
 
